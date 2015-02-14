@@ -1,6 +1,6 @@
-# BSC BYLAWS
+BSC BYLAWS
 
-## I. MEETINGS
+I. MEETINGS
 I.A. GENERAL MEMBERSHIP MEETINGS
 1. Calling general membership meetings
 a. The Board of Directors shall have power to call a general membership meeting at any time.
@@ -28,7 +28,7 @@ c. In the event that quorum is lost after the Board of Directors has been duly c
 9. A period at the beginning of every board meeting shall be reserved for soliciting new ideas and concerns from members of the organization.
 
 
-## II. PLACE OF BUSINESS
+II. PLACE OF BUSINESS
 II.A. The main office of the corporation shall be in Alameda County, California.
 
 
